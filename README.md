@@ -70,11 +70,5 @@ npm run typecheck
 npm run build
 ```
 
-## Before you go live
-
-- Replace demo data and confirm every number against the RHP; wrong data is the biggest risk to a facts-only product.
-- Keep the "not investment advice" footer. If you publish ratings commercially, check Indian regulations on research analyst / investment advice registration with a qualified professional.
-- Add peer data you trust: the valuation factors depend on the peers named in the offer document.
-=======
 # ipo-rating
->>>>>>> a205aaec69223ff3d0d15caf73d2a0c082c2e8fb
+>>>>>>>
